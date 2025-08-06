@@ -1,0 +1,107 @@
+.landing-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('https://img.freepik.com/premium-photo/office-blur-meeting-room-blurred-background-blurry-boardroom-interior-with-work-d-generative-ai_874904-41776.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 40px;
+  box-sizing: border-box;
+  gap: 100px;
+}
+
+.overlay {
+  background-color: rgb(82, 81, 81); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 2rem 5%;
+  width: 100%;
+  height: 100%;
+  color: rgb(252, 252, 252);
+  box-sizing: border-box;
+  gap: 3rem;
+}
+
+.left-section,
+.right-section {
+  background-color: rgba(7, 7, 7, 0.781);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(230, 229, 229, 0.534);
+  flex: 1;
+  box-sizing: border-box;
+  flex-direction: column;
+}
+
+.left-section {
+  max-width: 33%;
+}
+
+.right-section {
+  max-width: 75%;
+}
+
+
+.title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  margin: 1rem 0;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+.get-started {
+  background: #f0efef; 
+  border: 1px solid #fc0a0a;
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #070707;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.get-started:hover {
+  background: #f3bebe; 
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px#0a0a0a;
+}
+
+.right-section {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    flex-direction: column;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .left-section,
+  .right-section {
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+}
